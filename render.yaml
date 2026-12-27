@@ -1,0 +1,85 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# Ikki servis: backend (Docker, bepul) va frontend (statik sayt). Baza Render'da EMAS, Neon'da:
+# DATABASE_URL ni Dashboard'da qo'lda kiritasiz. Bu faylda hech qanday sir yo'q.
+# To'liq yo'riqnoma: docs/deploy-render-neon.md
+#
+# MUHIM: servis nomlari onrender.com manzilini belgilaydi. Nom band bo'lsa Render oxiriga tasodifiy
+# qo'shimcha qo'yadi: u holda CORS_ALLOWED_ORIGINS va VITE_API_BASE_URL ni haqiqiy manzilga o'zgartiring.
+services:
+  # --- Backend: Django + gunicorn (backend/Dockerfile) -----------------------------------------
+  - type: web
+    name: ravshanbek-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    rootDir: backend
+    # Jarayon tirikligi (bazaga tegmaydi). Render so'rovning Host sarlavhasiga servisning onrender.com manzilini qo'yadi.
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: PORT # Dockerfile 8000-portda tinglaydi (Render'ning standarti 10000)
+        value: "8000"
+      - key: SECRET_KEY # >= 50 belgi: python -c "import secrets; print(secrets.token_urlsafe(64))"
+        sync: false
+      - key: ADMIN_URL # tasodifiy admin yo'li, masalan: manage-x7q2k9 ("admin" qabul qilinmaydi)
+        sync: false
+      - key: DATABASE_URL # Neon'ning TO'G'RIDAN-TO'G'RI (pooler'siz) ulanish satri, ?sslmode=require bilan
+        sync: false
+      - key: ALLOWED_HOSTS # servisning o'z manzili (avtomatik)
+        fromService:
+          type: web
+          name: ravshanbek-api
+          envVarKey: RENDER_EXTERNAL_HOSTNAME
+      - key: CORS_ALLOWED_ORIGINS # faqat frontend manzili (sxema bilan, oxirida / siz)
+        value: https://ravshanbek-portfolio.onrender.com
+      - key: NUM_PROXIES # Render proksisi oxiriga mijoz IP'sini qo'shadi; throttle va admin bloklash shundan foydalanadi
+        value: "1"
+      - key: KEEPALIVE # bepul tarifda 750 soat umumiy limit bor: docs/deploy-render-neon.md "Soat limiti"
+        value: "0"
+      - key: TELEGRAM_BOT_TOKEN # ixtiyoriy; bo'sh qolsa xabarlar faqat bazada saqlanadi
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+
+  # --- Frontend: statik sayt (Vite build; kontent build vaqtida backend API'dan olinadi) -----------
+  - type: web
+    name: ravshanbek-portfolio
+    runtime: static
+    region: frankfurt
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: VITE_API_BASE_URL # backend manzili: kontakt forma va snapshot shu yerga murojaat qiladi
+        value: https://ravshanbek-api.onrender.com
+      - key: SNAPSHOT_STRICT # API javob bermasa build YIQILADI (fixture jimgina chiqib ketmasin)
+        value: "1"
+      - key: SNAPSHOT_RETRIES # bepul backend uyg'onishi ~1 daqiqa oladi
+        value: "6"
+      - key: SNAPSHOT_TIMEOUT_MS
+        value: "60000"
+      - key: SNAPSHOT_RETRY_DELAY_MS
+        value: "5000"
+    routes:
+      - type: rewrite # SPA: /uz/cv, /en/projects/qozon kabi manzillar index.html'ga
+        source: /*
+        destination: /index.html
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

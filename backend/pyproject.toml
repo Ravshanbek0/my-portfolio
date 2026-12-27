@@ -1,0 +1,33 @@
+# Paketlar requirements*.txt da pin qilingan (pip). Bu fayl faqat asboblar sozlamasi.
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".venv", "staticfiles", "media"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "DJ", "S", "SIM", "C4", "RUF"]
+ignore = [
+    "DJ001",   # null=True CharField: ishlatilmaydi, lekin JSON/URL uchun kerak bo'lsa ruxsat
+    "RUF012",  # Django Meta/admin sinf atributlari
+    "E501",    # kod qatorlarini `ruff format` o'rab beradi; uzun izoh/matnlar ruxsat
+]
+
+[tool.ruff.lint.per-file-ignores]
+"config/settings/*.py" = ["F403", "F405"]
+"config/settings/test.py" = ["S105"]
+"tests/**" = ["S101", "S105", "S106", "S311", "RUF001"]  # RUF001: o'zbekcha ʻ harfi
+"**/migrations/*.py" = ["E501", "RUF012", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings.test"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers"
+filterwarnings = [
+    "error::django.utils.deprecation.RemovedInDjango60Warning",
+    "ignore:No directory at:UserWarning",  # WhiteNoise: testda collectstatic yo'q
+]

@@ -1,0 +1,446 @@
+{
+  "generated_at": "2026-12-26",
+  "source": "fixture",
+  "profile": {
+    "full_name": "Ravshanbek Nabijonov",
+    "headline": {
+      "uz": "Fullstack dasturchi: Python/Django, PostgreSQL, React",
+      "en": "Fullstack developer: Python/Django, PostgreSQL, React"
+    },
+    "bio": {
+      "uz": "Fargʻona shahridan fullstack dasturchiman. 2024-yil sentyabridan beri jamoalarda va kompaniyalarda amaliy loyihalar ustida ishlayman: CodeNest jamoasi, Planoraup startapi, myCloud va IMSoft. Backend tomonda Python, Django va PostgreSQL, frontend tomonda React bilan ishlayman.",
+      "en": "I am a fullstack developer from Fergana. Since September 2024 I have been working on real projects in teams and companies: the CodeNest team, the Planoraup startup, myCloud and IMSoft. On the backend I work with Python, Django and PostgreSQL, on the frontend with React."
+    },
+    "location": { "uz": "Fargʻona, Oʻzbekiston", "en": "Fergana, Uzbekistan" },
+    "public_email": "rnabijonov66@gmail.com",
+    "telegram_username": "ravshanbeko6",
+    "github_url": "https://github.com/Ravshanbek0",
+    "linkedin_url": "",
+    "youtube_url": "https://www.youtube.com/@ToonVibeMusic/"
+  },
+  "experience": [
+    {
+      "kind": "work",
+      "organization": "IMSoft",
+      "title": { "uz": "Amaliyotchi", "en": "Intern" },
+      "note": { "uz": "", "en": "" },
+      "projects": ["Qozon", "AI Video Generator Studio", "Oqsoqol AI", "ChatPlace", "Taklifnoma"],
+      "start": "2026-05",
+      "end": null,
+      "order": 1
+    },
+    {
+      "kind": "work",
+      "organization": "myCloud",
+      "title": { "uz": "Amaliyotchi", "en": "Intern" },
+      "note": {
+        "uz": "myCloud sayti redizayni: fullstack (mycloud-main, mycloud-user).",
+        "en": "Redesign of the myCloud website: fullstack (mycloud-main, mycloud-user)."
+      },
+      "projects": [],
+      "start": "2025-12",
+      "end": "2026-03",
+      "order": 2
+    },
+    {
+      "kind": "work",
+      "organization": "Planoraup",
+      "title": { "uz": "Frontend dasturchi", "en": "Frontend developer" },
+      "note": {
+        "uz": "Startap jamoasida Planoraup loyihasi ustida jamoa bilan ishlaganman.",
+        "en": "Worked with the team on the Planoraup project at a startup."
+      },
+      "projects": [],
+      "start": "2025-07",
+      "end": "2025-11",
+      "order": 3
+    },
+    {
+      "kind": "work",
+      "organization": "CodeNest",
+      "title": { "uz": "", "en": "" },
+      "note": {
+        "uz": "Oʻzimiz ochgan jamoa: turli CRM va landing pageʼlar.",
+        "en": "A team we founded ourselves: various CRMs and landing pages."
+      },
+      "projects": [],
+      "start": "2024-09",
+      "end": "2025-05",
+      "order": 4
+    },
+    {
+      "kind": "education",
+      "organization": "Codial",
+      "title": { "uz": "Frontend kursi", "en": "Frontend course" },
+      "note": { "uz": "Sertifikat bilan tamomlangan.", "en": "Completed with a certificate." },
+      "projects": [],
+      "start": null,
+      "end": "2024-03",
+      "order": 5
+    }
+  ],
+  "skills": [
+    { "id": "python", "name": { "uz": "Python", "en": "Python" }, "note": { "uz": "", "en": "" }, "category": "backend", "order": 1 },
+    { "id": "django", "name": { "uz": "Django", "en": "Django" }, "note": { "uz": "", "en": "" }, "category": "backend", "order": 2 },
+    { "id": "drf", "name": { "uz": "Django REST framework", "en": "Django REST framework" }, "note": { "uz": "", "en": "" }, "category": "backend", "order": 3 },
+    { "id": "postgresql", "name": { "uz": "PostgreSQL", "en": "PostgreSQL" }, "note": { "uz": "", "en": "" }, "category": "database", "order": 4 },
+    { "id": "auth", "name": { "uz": "Autentifikatsiya", "en": "Authentication" }, "note": { "uz": "JWT, sessiyalar", "en": "JWT, sessions" }, "category": "backend", "order": 5 },
+    { "id": "telegram-bots", "name": { "uz": "Telegram botlar", "en": "Telegram bots" }, "note": { "uz": "", "en": "" }, "category": "backend", "order": 6 },
+    { "id": "docker", "name": { "uz": "Docker", "en": "Docker" }, "note": { "uz": "", "en": "" }, "category": "devops", "order": 7 },
+    { "id": "react", "name": { "uz": "React", "en": "React" }, "note": { "uz": "", "en": "" }, "category": "frontend", "order": 8 },
+    { "id": "typescript", "name": { "uz": "TypeScript", "en": "TypeScript" }, "note": { "uz": "", "en": "" }, "category": "frontend", "order": 9 },
+    { "id": "tailwind", "name": { "uz": "Tailwind CSS", "en": "Tailwind CSS" }, "note": { "uz": "", "en": "" }, "category": "frontend", "order": 10 },
+    { "id": "fal-ai", "name": { "uz": "fal.ai", "en": "fal.ai" }, "note": { "uz": "Rasm va video generatsiyasi APIʼsi; ytstudio loyihasi shu orqali ishlaydi", "en": "Image and video generation API; the ytstudio project runs on it" }, "category": "ai", "order": 11 },
+    { "id": "capcut", "name": { "uz": "CapCut", "en": "CapCut" }, "note": { "uz": "Video montaj", "en": "Video editing" }, "category": "ai", "order": 12 },
+    { "id": "inshot", "name": { "uz": "InShot", "en": "InShot" }, "note": { "uz": "Telefonda tezkor montaj", "en": "Quick mobile editing" }, "category": "ai", "order": 13 },
+    { "id": "flow", "name": { "uz": "Flow", "en": "Flow" }, "note": { "uz": "Googleʼning AI video vositasi", "en": "Google's AI video tool" }, "category": "ai", "order": 14 },
+    { "id": "chatgpt", "name": { "uz": "ChatGPT / OpenAI", "en": "ChatGPT / OpenAI" }, "note": { "uz": "Matn, ssenariy va kod; API orqali ham", "en": "Text, scripts and code; also through the API" }, "category": "ai", "order": 15 },
+    { "id": "claude", "name": { "uz": "Claude", "en": "Claude" }, "note": { "uz": "Kod yozish va matn bilan ishlash", "en": "Coding and writing" }, "category": "ai", "order": 16 },
+    { "id": "gemini", "name": { "uz": "Gemini", "en": "Gemini" }, "note": { "uz": "Matn va rasm bilan ishlash, API orqali ham", "en": "Text and image work, also through the API" }, "category": "ai", "order": 17 },
+    { "id": "elevenlabs", "name": { "uz": "ElevenLabs", "en": "ElevenLabs" }, "note": { "uz": "Ovoz va diktor yaratish", "en": "Voice and narration generation" }, "category": "ai", "order": 18 },
+    { "id": "midjourney", "name": { "uz": "Midjourney", "en": "Midjourney" }, "note": { "uz": "Rasm generatsiyasi", "en": "Image generation" }, "category": "ai", "order": 19 },
+    { "id": "runway", "name": { "uz": "Runway", "en": "Runway" }, "note": { "uz": "AI video va montaj", "en": "AI video and editing" }, "category": "ai", "order": 20 },
+    { "id": "firebase", "name": { "uz": "Firebase", "en": "Firebase" }, "note": { "uz": "Realtime Database, Auth", "en": "Realtime Database, Auth" }, "category": "database", "order": 21 }
+  ],
+  "projects": [
+    {
+      "slug": "youtube-automation",
+      "title": { "uz": "AI Video Generator Studio", "en": "AI Video Generator Studio" },
+      "summary": {
+        "uz": "YouTube uchun AI yordamida video yaratuvchi yirik SaaS (9 000+ qator Python, 15 000+ qator frontend): ssenariy, ovoz, subtitr, rasm yoki video va montaj. Generatsiya fal.ai orqali, hisob kreditga asoslangan. Hozir demo rejim: roʻyxatdan oʻtish ishlaydi, generatsiya serveri oʻchirilgan.",
+        "en": "A large AI video-generation SaaS for YouTube (9,000+ lines of Python, 15,000+ of frontend): script, voice, subtitles, image or video and editing. Generation runs on fal.ai and usage is credit-based. Currently in demo mode: sign-up works, the generation server is switched off."
+      },
+      "description": { "uz": "", "en": "" },
+      "role": { "uz": "Asosiy dasturchi", "en": "Lead developer" },
+      "year": 2026,
+      "status": null,
+      "is_main": true,
+      "order": 1,
+      "skills": ["python", "django", "drf", "auth", "react", "fal-ai", "chatgpt", "gemini", "elevenlabs"],
+      "links": { "live": "https://ytstudio.uz/", "source": null, "docs": null },
+      "case_study": {
+        "reviewed": true,
+        "architecture": {
+          "nodes": [
+            { "id": "client", "kind": "client", "x": 0, "y": 0, "label": { "uz": "React ilovasi", "en": "React app" } },
+            { "id": "api", "kind": "api", "x": 1, "y": 0, "label": { "uz": "Django + DRF (JWT)", "en": "Django + DRF (JWT)" } },
+            { "id": "worker", "kind": "worker", "x": 2, "y": 0, "label": { "uz": "Fon oqimi (thread)", "en": "Background thread" } },
+            { "id": "ai", "kind": "external", "x": 3, "y": 0, "label": { "uz": "fal.ai, OpenAI, Gemini", "en": "fal.ai, OpenAI, Gemini" } },
+            { "id": "db", "kind": "db", "x": 1, "y": 1, "label": { "uz": "DB: natijalar, GenerationJob", "en": "DB: results, GenerationJob" } },
+            { "id": "ffmpeg", "kind": "service", "x": 3, "y": 1, "label": { "uz": "ffmpeg montaj", "en": "ffmpeg render" } }
+          ],
+          "edges": [
+            { "from": "client", "to": "api" },
+            { "from": "api", "to": "worker", "label": { "uz": "boshlash", "en": "start" } },
+            { "from": "worker", "to": "ai", "label": { "uz": "bosqichlar", "en": "stages" } },
+            { "from": "worker", "to": "db", "bidirectional": true, "label": { "uz": "yozish / resume", "en": "write / resume" } },
+            { "from": "worker", "to": "ffmpeg", "label": { "uz": "montaj", "en": "render" } }
+          ]
+        },
+        "data_flow": {
+          "uz": [
+            "Foydalanuvchi video buyurtma beradi; kredit yetarliligi tekshiriladi.",
+            "Fon oqimi pipelineʼni ishga tushiradi: ssenariy, ovoz, subtitr, har segment uchun rasm yoki video, soʻng ffmpeg bilan montaj.",
+            "Har bosqich `GenerationJob` bilan kuzatiladi: kutilmoqda, bajarilmoqda, tayyor yoki xato.",
+            "Tugagan har bir rasm yoki video darhol bazaga yoziladi, shuning uchun haqiqiy pulga tushgan natija yoʻqolmaydi.",
+            "Bosqich xato bersa, `retry_count` oshiriladi va yangi fon oqimida `_resume_pipeline` ishga tushadi.",
+            "Qayta urinish bazadagi holatga qaraydi: audio, subtitr va tayyor segmentlar qayta yaratilmaydi, faqat yetishmayotgan qism bajariladi.",
+            "Urinishlar `MAX_AUTO_RETRIES = 2` bilan cheklangan; chegaradan oshsa video `FAILED` boʻladi."
+          ],
+          "en": [
+            "The user orders a video; the credit balance is checked first.",
+            "A background thread runs the pipeline: script, voice, subtitles, an image or video per segment, then ffmpeg rendering.",
+            "Each stage is tracked by a `GenerationJob`: pending, running, done or failed.",
+            "Every finished image or video is written to the database at once, so results that already cost real money are never lost.",
+            "If a stage fails, `retry_count` is incremented and `_resume_pipeline` starts in a new background thread.",
+            "The retry reads the stored state: audio, subtitles and finished segments are not regenerated, only the missing part runs.",
+            "Retries are capped by `MAX_AUTO_RETRIES = 2`; past the cap the video is marked `FAILED`."
+          ]
+        },
+        "challenge": {
+          "uz": "Pipelineʼning har qadami sekin va pulli tashqi APIʼlarga tayanadi, ular esa xato qiladi. Xatoda hammasini qaytadan boshlash foydalanuvchini kutdiradi va haqiqiy pulni ikki marta sarflaydi.",
+          "en": "Every step of the pipeline relies on slow, paid external APIs, and those APIs fail. Restarting everything after an error makes the user wait and spends real money twice."
+        },
+        "solution": {
+          "uz": "Har tugagan natija darhol bazada saqlanadi. Xatoda pipeline bazadagi holatga qarab davom etadi va faqat yetishmayotgan qismni bajaradi. Urinishlar soni cheklangan, shuning uchun notoʻgʻri API kalit kabi doimiy xato cheksiz aylanib qolmaydi. Birinchi urinishdagi xatti-harakat resume kiritilishidan oldingi bilan bir xil.",
+          "en": "Every finished result is persisted immediately. After a failure the pipeline continues from the stored state and runs only what is missing. Retries are capped, so a permanent error such as a wrong API key cannot loop forever. The first attempt behaves exactly as it did before resume existed."
+        }
+      }
+    },
+    {
+      "slug": "qozon",
+      "title": { "uz": "Qozon", "en": "Qozon" },
+      "summary": {
+        "uz": "Koʻp restoranli buyurtma boshqaruv platformasi: buyurtmalar, stollar, retsept boʻyicha ombor va xodim rollari.",
+        "en": "A multi-restaurant order management platform: orders, tables, recipe-based inventory and staff roles."
+      },
+      "description": { "uz": "", "en": "" },
+      "role": { "uz": "Asosiy dasturchi", "en": "Lead developer" },
+      "year": 2026,
+      "status": null,
+      "is_main": true,
+      "order": 2,
+      "skills": ["python", "django", "drf", "postgresql", "auth"],
+      "links": { "live": "https://qozon-landing.vercel.app/", "source": null, "docs": null },
+      "case_study": {
+        "reviewed": true,
+        "architecture": {
+          "nodes": [
+            { "id": "client", "kind": "client", "x": 0, "y": 0, "label": { "uz": "Mijoz, kassa, afitsant", "en": "Customer, POS, waiter" } },
+            { "id": "api", "kind": "api", "x": 1, "y": 0, "label": { "uz": "Django + DRF (JWT)", "en": "Django + DRF (JWT)" } },
+            { "id": "orders", "kind": "service", "x": 2, "y": 0, "label": { "uz": "Order: holat mashinasi", "en": "Order state machine" } },
+            { "id": "inventory", "kind": "service", "x": 3, "y": 0, "label": { "uz": "Ombor xizmati", "en": "Inventory service" } },
+            { "id": "db", "kind": "db", "x": 3, "y": 1, "label": { "uz": "PostgreSQL: zaxira, jurnal", "en": "PostgreSQL: stock, ledger" } }
+          ],
+          "edges": [
+            { "from": "client", "to": "api" },
+            { "from": "api", "to": "orders" },
+            { "from": "orders", "to": "inventory", "label": { "uz": "PREPARING", "en": "PREPARING" } },
+            { "from": "inventory", "to": "db", "label": { "uz": "qator qulfi + F()", "en": "row lock + F()" } }
+          ]
+        },
+        "data_flow": {
+          "uz": [
+            "Oshxona xodimi buyurtmani «Tayyorlanmoqda» holatiga oʻtkazadi; zaxira aynan shu lahzada yechiladi.",
+            "`Order.advance()` buyurtma turi va rolga qarab oʻtish ruxsatini tekshiradi.",
+            "Holatni saqlash va ombordan yechish bitta DB tranzaksiyasida bajariladi.",
+            "Har bir taomning resepti boʻyicha kerakli xomashyo miqdori jamlanadi.",
+            "Shu xomashyo qatorlari `select_for_update` bilan qulflanadi; parallel buyurtma navbat kutadi.",
+            "Zaxira yetmasa, 409 xato qaytadi va butun tranzaksiya, holat oʻzgarishi ham, ortga qaytadi. Yetsa, `F()` bilan yechiladi va `StockMovement` jurnaliga yoziladi.",
+            "Tayyorlash boshlangan buyurtma bekor qilinsa, xomashyo jurnal boʻyicha shu qulf ostida qaytariladi."
+          ],
+          "en": [
+            "Kitchen staff move an order to «Preparing»; stock is deducted at exactly that moment.",
+            "`Order.advance()` checks whether the transition is allowed for the order type and the role.",
+            "Saving the status and deducting stock happen in one database transaction.",
+            "The required ingredient quantities are summed from each dish's recipe.",
+            "Those ingredient rows are locked with `select_for_update`; a parallel order waits its turn.",
+            "If stock is short, a 409 error is returned and the whole transaction, status change included, rolls back. Otherwise stock is reduced with `F()` and a `StockMovement` ledger row is written.",
+            "If a preparing order is cancelled, the ingredients are restored from the ledger under the same lock."
+          ]
+        },
+        "challenge": {
+          "uz": "Ikki buyurtma bir vaqtda bir xil xomashyoni tekshirsa, ikkalasi ham «yetarli» deb hisoblab zaxirani yechadi va u sezilmay minusga tushadi (tekshir-keyin-yoz poygasi).",
+          "en": "When two orders check the same ingredient at the same time, both see «enough» and both deduct it, so stock silently goes negative (a check-then-act race)."
+        },
+        "solution": {
+          "uz": "Tekshirish va yechish bitta tranzaksiyada, xomashyo qatorlari qulf ostida; yangilash atomik `F()` bilan; har oʻzgarish `StockMovement` jurnalida. Zaxira yetmasa, holat oʻtishi butunlay bekor qilinadi. Retsepti yoʻq taomlar jim oʻtkaziladi, shuning uchun ombor toʻliq sozlanmagan boʻlsa ham buyurtma oqimi toʻxtamaydi.",
+          "en": "Checking and deducting happen in one transaction with the ingredient rows locked; the update is atomic with `F()`; every change lands in the `StockMovement` ledger. If stock is short the whole status transition is cancelled. Dishes without a recipe are skipped silently, so an unfinished inventory setup never blocks the order flow."
+        }
+      }
+    },
+    {
+      "slug": "barber",
+      "title": { "uz": "Barber", "en": "Barber" },
+      "summary": {
+        "uz": "Usta bron qilish platformasi, Telegram Mini App: bron, real vaqtli chat va platforma admin paneli.",
+        "en": "A barber booking platform as a Telegram Mini App: bookings, real-time chat and a platform admin panel."
+      },
+      "description": {
+        "uz": "## Bu nima\nUsta bron qilish platformasi, Telegram Mini App sifatida ishlaydi: bitta ilovada ham mijoz, ham usta.\n\n## Mijoz uchun\n- Ustalarni qidirish va koʻrish, kirmasdan ham (mehmon-birinchi).\n- Sana va ish vaqtidan avtomatik hosil boʻladigan vaqt slotlari bilan onlayn bron, bron eslatmalari.\n- Usta bilan 1:1 real-time chat.\n\n## Usta uchun\n- Navbat jadvali real vaqtda yangilanadi, bron holatini oʻzgartirish mumkin.\n- Ish vaqti, chegirma va kunlik kirimni boshqarish.\n- Profil yaratilganda akkaunt avtomatik usta boʻladi.\n\n## Texnik tomoni\n- **Kirish:** Telegram ichida `initData` backendda HMAC bilan tekshiriladi, alohida login va parol yoʻq (brauzerda dev-login zaxirasi). Telefon va OTP orqali kirish ham bor.\n- **Backend:** Django + DRF + Channels (WebSocket), Redis, JWT (SimpleJWT), PostgreSQL.\n- **Real-time:** signal orqali bildirishnomalar va chat WebSocketʼda.\n- **Frontend:** React (Vite) mobil-birinchi mijoz ilovasi, alohida admin panel.",
+        "en": "## What it is\nA barber booking platform that runs as a Telegram Mini App: customers and barbers in one app.\n\n## For customers\n- Search and browse barbers, even without signing in (guest-first).\n- Online booking with time slots generated from the date and working hours, plus booking reminders.\n- A 1:1 real-time chat with the barber.\n\n## For barbers\n- The queue table updates in real time and booking statuses can be changed.\n- Managing working hours, discounts and the daily income.\n- The account becomes a barber account automatically when a profile is created.\n\n## Technical side\n- **Sign-in:** inside Telegram the `initData` is verified on the backend with an HMAC, so there is no separate login and password (with a dev-login fallback in a browser). Phone and OTP sign-in exists too.\n- **Backend:** Django + DRF + Channels (WebSocket), Redis, JWT (SimpleJWT), PostgreSQL.\n- **Real-time:** notifications through signals, and the chat over WebSocket.\n- **Frontend:** a mobile-first React (Vite) customer app and a separate admin panel."
+      },
+      "role": { "uz": "Asosiy dasturchi", "en": "Lead developer" },
+      "year": 2026,
+      "status": null,
+      "is_main": false,
+      "order": 6,
+      "skills": ["python", "django", "drf", "postgresql", "auth", "telegram-bots", "react"],
+      "links": { "live": "https://t.me/barberC_bot", "source": null, "docs": null },
+      "case_study": {
+        "reviewed": false,
+        "architecture": {
+          "nodes": [
+            { "id": "telegram", "kind": "external", "x": 0, "y": 0, "label": { "uz": "Telegram Mini App", "en": "Telegram Mini App" } },
+            { "id": "miniapp", "kind": "client", "x": 1, "y": 0, "label": { "uz": "React ilovasi", "en": "React app" } },
+            { "id": "auth", "kind": "api", "x": 2, "y": 0, "label": { "uz": "Django: HMAC tekshiruvi", "en": "Django: HMAC check" } },
+            { "id": "jwt", "kind": "service", "x": 3, "y": 0, "label": { "uz": "SimpleJWT", "en": "SimpleJWT" } },
+            { "id": "ws", "kind": "service", "x": 1, "y": 1, "label": { "uz": "Channels WebSocket", "en": "Channels WebSocket" } },
+            { "id": "db", "kind": "db", "x": 2, "y": 1, "label": { "uz": "PostgreSQL: foydalanuvchi", "en": "PostgreSQL: users" } }
+          ],
+          "edges": [
+            { "from": "telegram", "to": "miniapp", "label": { "uz": "initData", "en": "initData" } },
+            { "from": "miniapp", "to": "auth", "label": { "uz": "initData", "en": "initData" } },
+            { "from": "auth", "to": "jwt", "label": { "uz": "token", "en": "token" } },
+            { "from": "auth", "to": "db", "label": { "uz": "mehmon", "en": "guest user" } },
+            { "from": "miniapp", "to": "ws", "label": { "uz": "?token=JWT", "en": "?token=JWT" } }
+          ]
+        },
+        "data_flow": {
+          "uz": [
+            "Mini App Telegram ichida ochiladi; Telegram imzolangan `initData` satrini beradi.",
+            "Frontend uni `telegram/webapp/` endpointʼiga yuboradi.",
+            "Backend `hash`ni ajratadi, qolgan juftliklarni saralab `data_check_string` yasaydi va HMAC-SHA256 bilan hisoblangan qiymatni `compare_digest` orqali solishtiradi.",
+            "Imzo toʻgʻri boʻlsa, foydalanuvchi topiladi yoki yangi mehmon sifatida yaratiladi.",
+            "SimpleJWT juftligi qaytadi: access 1 kun, refresh 30 kun.",
+            "REST soʻrovlarida token sarlavhada, WebSocketʼda `?token=` orqali; Channels middleware uni tekshiradi.",
+            "`initData` kelmasa, tasodifiy `client_id` hashʼi boʻyicha alohida mehmon yaratiladi; bron qilish uchun telefon OTP bilan tasdiqlanadi."
+          ],
+          "en": [
+            "The Mini App opens inside Telegram; Telegram supplies a signed `initData` string.",
+            "The frontend posts it to the `telegram/webapp/` endpoint.",
+            "The backend splits off `hash`, sorts the remaining pairs into a `data_check_string` and compares the computed HMAC-SHA256 with `compare_digest`.",
+            "If the signature is valid, the user is looked up or created as a new guest.",
+            "A SimpleJWT pair is returned: access for 1 day, refresh for 30 days.",
+            "REST calls send the token in a header, the WebSocket sends it as `?token=`; Channels middleware verifies it.",
+            "If `initData` is missing, a separate guest is created from the hash of a random `client_id`; booking requires phone verification by OTP."
+          ]
+        },
+        "challenge": {
+          "uz": "Mini Appʼda login va parol yoʻq, shaxsni ishonchli tekshirish kerak. Lekin `initData` har doim ham kelmaydi, mehmonlar bir-biriga aralashib ketmasligi va sahifa qayta yuklanganda progressi yoʻqolmasligi kerak.",
+          "en": "A Mini App has no login or password, so identity must be verified reliably. Yet `initData` does not always arrive, guests must never merge with each other, and a page reload must not wipe their progress."
+        },
+        "solution": {
+          "uz": "Telegram spetsifikatsiyasi boʻyicha HMAC tekshiruvi, soʻng mehmon-birinchi oqim: roʻyxatdan oʻtish faqat bron qilishda. Zaxira mehmon Telegram id boʻyicha emas (soxtalashtirish xavfi), qurilma boʻyicha barqaror tasodifiy `client_id` hashʼi boʻyicha topiladi. Bir xil JWT REST va WebSocketʼda ishlaydi.",
+          "en": "HMAC verification per the Telegram spec, then a guest-first flow: registration only happens at booking time. The fallback guest is not keyed on a claimed Telegram id (impersonation risk) but on the hash of a random `client_id` that is stable per device. One JWT serves both REST and WebSocket."
+        }
+      }
+    },
+    {
+      "slug": "chatplace",
+      "title": { "uz": "ChatPlace", "en": "ChatPlace" },
+      "summary": {
+        "uz": "Instagram izohlarini avtomatik DMʼga aylantiradigan SaaS (MVP): izoh, avto-javob, lead CRMʼga tushadi.",
+        "en": "A SaaS (MVP) that turns Instagram comments into automated DMs: comment, auto-reply, lead saved to a CRM."
+      },
+      "description": {
+        "uz": "## Bu nima\nInstagram izohlarini avtomatik DMʼga aylantiruvchi SaaS (MVP): kalit soʻzni izohga yozishadi, tizim javob beradi va DM yuboradi, lid esa CRMʼga tushadi.\n\n## Ilovada nimalar bor\n- Bosh sahifa: yigʻilgan lidlar, faol avtomatlar, bugungi va jami DM, triggerlar, konversiya va soʻnggi 14 kunlik grafik.\n- Instagram hisoblarni ulash (Meta OAuth).\n- Avtomatlashtirish: kalit soʻzga qarab izohga javob va DM.\n- CRM: lidlar roʻyxati va jamoa.\n\n## Texnik tomoni\n- **Backend:** Django + DRF, JWT (SimpleJWT), PostgreSQL.\n- **Navbat:** Celery + Redis, avtomatlashtirishning fon vazifalari uchun.\n- **Xizmatlar:** Meta Graph API klienti, kalit soʻz moslash, obunani tekshirish (follow-check) va DM yuborish `core/services` ichida.\n- **Frontend:** React + Vite.\n- Docker Compose (Postgres + Redis) va Render uchun deploy fayllari bor.",
+        "en": "## What it is\nA SaaS (MVP) that turns Instagram comments into automated DMs: someone comments a keyword, the system replies and sends a DM, and the lead is saved to a CRM.\n\n## What is in the app\n- Dashboard: collected leads, active automations, today's and total DMs, triggers, conversion and a 14-day chart.\n- Connecting Instagram accounts (Meta OAuth).\n- Automation: a reply and a DM depending on the keyword in the comment.\n- CRM: a list of leads, and a team.\n\n## Technical side\n- **Backend:** Django + DRF, JWT (SimpleJWT), PostgreSQL.\n- **Queue:** Celery + Redis, for the background jobs of the automations.\n- **Services:** the Meta Graph API client, keyword matching, the follow check and DM sending live in `core/services`.\n- **Frontend:** React + Vite.\n- Docker Compose (Postgres + Redis) and deploy files for Render are included."
+      },
+      "role": { "uz": "Asosiy dasturchi", "en": "Lead developer" },
+      "year": 2026,
+      "status": null,
+      "is_main": false,
+      "order": 4,
+      "skills": ["python", "django", "drf", "postgresql", "auth", "docker", "react"],
+      "links": { "live": "https://chatplace-fgsy.onrender.com", "source": null, "docs": null },
+      "case_study": null
+    },
+    {
+      "slug": "yuk-bot",
+      "title": { "uz": "Yuk Agregatori", "en": "Freight Aggregator" },
+      "summary": {
+        "uz": "Oʻzbekiston logistika yuklari uchun Telegram bot va veb-ilova agregatori.",
+        "en": "A Telegram bot and web app aggregating freight loads across Uzbekistan."
+      },
+      "description": {
+        "uz": "## Bu nima\nOʻzbekiston logistika yuklari uchun agregator: Telegramʼdagi yuk eʼlonlarini bir joyga yigʻib, bot va veb-ilova orqali qidirish imkonini beradi.\n\n## Tizim qismlari\n- **Backend API:** Django 5, DRF, PostgreSQL, JWT (SimpleJWT).\n- **Telegram bot:** `aiogram 3`.\n- **Scraper:** `Telethon` userbot, eʼlonlarni yigʻadi.\n- **Veb-ilova:** React 18 + Vite.\n- Hammasi Docker Compose bilan ishga tushadi.\n\n## Qidiruv\nPostgreSQLʼda `pg_trgm` bilan «yaqin natijalar» topiladi; SQLiteʼda oddiy `icontains` zaxirasi ishlaydi.\n\n## Yuk xaritasi (onlayn demo)\nAlohida `web/` qismi onlayn demo sifatida ochiq. Interfeysda: Oʻzbekiston xaritasida yuklar yoʻnalishlari, chap tomonda yuklar roʻyxati (yoʻnalish, yuk turi, ogʻirlik, mashina turi, narx, eʼlon vaqti), tepada faol yuklar, yoʻnalishlar va soʻnggi 24 soat soni, filtrlar, shahar va yoʻnalish boʻyicha qidiruv (Ctrl K), UZ / RU / EN tillari va qorongʻi mavzu.\n\nYuklar jonli oqim (SSE) orqali yangilanadi. Stek: Django, DRF, Celery, PostgreSQL va React + TypeScript, xarita MapLibre GL JSʼda.\n\nDemo faqat sunʼiy maʼlumot bilan ishlaydi va interfeysning oʻzida shunday deyilgan.\n\n## Maxfiylik\nVeb (xarita) qismida haqiqiy guruh nomlari, telefon raqamlari, Telegram usernameʼlar va xabarlarning xom matni veb-bazaga, API javoblariga, loglarga va gitʼga tushmaydi: ular qabul qilish (ingestion) bosqichidagi maxfiylik filtri bilan olib tashlanadi, frontendʼda emas.",
+        "en": "## What it is\nAn aggregator for freight loads in Uzbekistan: it collects load postings from Telegram into one place and makes them searchable through a bot and a web app.\n\n## Parts of the system\n- **Backend API:** Django 5, DRF, PostgreSQL, JWT (SimpleJWT).\n- **Telegram bot:** `aiogram 3`.\n- **Scraper:** a `Telethon` userbot that collects the postings.\n- **Web app:** React 18 + Vite.\n- Everything starts with Docker Compose.\n\n## Search\nOn PostgreSQL, `pg_trgm` finds \"close matches\"; on SQLite a plain `icontains` fallback is used.\n\n## Freight map (online demo)\nA separate `web/` part is open as an online demo. In the interface: routes of the loads on a map of Uzbekistan, a list of loads on the left (route, cargo type, weight, vehicle type, price, posting time), counters for active loads, routes and the last 24 hours at the top, filters, search by city and route (Ctrl K), UZ / RU / EN languages and a dark theme.\n\nLoads are updated through a live event stream (SSE). Stack: Django, DRF, Celery, PostgreSQL and React + TypeScript, with the map on MapLibre GL JS.\n\nThe demo works with synthetic data only, and the interface itself says so.\n\n## Privacy\nIn the web (map) part, real group names, phone numbers, Telegram usernames and raw message text never reach the web database, API responses, the logs or git: they are stripped by a privacy filter at the ingestion step, not in the frontend."
+      },
+      "role": { "uz": "Asosiy dasturchi", "en": "Lead developer" },
+      "year": 2026,
+      "status": null,
+      "is_main": false,
+      "order": 5,
+      "skills": ["python", "django", "drf", "postgresql", "auth", "telegram-bots", "docker", "react"],
+      "links": { "live": "https://yuk-bot-seven.vercel.app/", "source": null, "docs": null },
+      "case_study": null
+    },
+    {
+      "slug": "mycloud",
+      "title": { "uz": "myCloud", "en": "myCloud" },
+      "summary": {
+        "uz": "Toshkentdagi hosting va data-markaz kompaniyasi (VPS, kolokeyshn, videokuzatuv) saytining redizayni: zamonaviy interfeys va noldan qayta yozilgan backend.",
+        "en": "A redesign of the website of a Tashkent hosting and data-center company (VPS, colocation, video surveillance): a modern interface and a backend rewritten from scratch."
+      },
+      "description": { "uz": "", "en": "" },
+      "role": { "uz": "Fullstack dasturchi", "en": "Fullstack developer" },
+      "year": 2025,
+      "status": null,
+      "is_main": true,
+      "order": 3,
+      "skills": ["python", "django", "drf", "postgresql", "auth", "docker", "react", "tailwind"],
+      "links": { "live": "https://mycloud-main-app.vercel.app/", "source": null, "docs": null },
+      "case_study": {
+        "reviewed": true,
+        "architecture": {
+          "nodes": [
+            { "id": "client", "kind": "client", "x": 0, "y": 0, "label": { "uz": "React kabinet (JWT)", "en": "React dashboard (JWT)" } },
+            { "id": "api", "kind": "api", "x": 1, "y": 0, "label": { "uz": "Django + DRF, SimpleJWT", "en": "Django + DRF, SimpleJWT" } },
+            { "id": "pricing", "kind": "service", "x": 2, "y": 0, "label": { "uz": "Narx serverda hisoblanadi", "en": "Server-side pricing" } },
+            { "id": "orders", "kind": "service", "x": 3, "y": 0, "label": { "uz": "Checkout (atomik)", "en": "Checkout (atomic)" } },
+            { "id": "gateway", "kind": "external", "x": 2, "y": 1, "label": { "uz": "Click / Payme (demo rejim)", "en": "Click / Payme (demo mode)" } },
+            { "id": "billing", "kind": "service", "x": 3, "y": 1, "label": { "uz": "Billing: pul amallari", "en": "Billing: money operations" } },
+            { "id": "db", "kind": "db", "x": 3, "y": 2, "label": { "uz": "PostgreSQL: daftar", "en": "PostgreSQL: ledger" } }
+          ],
+          "edges": [
+            { "from": "client", "to": "api" },
+            { "from": "api", "to": "pricing", "label": { "uz": "narx", "en": "price" } },
+            { "from": "pricing", "to": "orders", "label": { "uz": "checkout", "en": "checkout" } },
+            { "from": "orders", "to": "billing", "label": { "uz": "hisob-faktura", "en": "invoice" } },
+            { "from": "gateway", "to": "billing", "label": { "uz": "tasdiq", "en": "confirm" } },
+            { "from": "billing", "to": "db", "bidirectional": true, "label": { "uz": "qator qulfi", "en": "row lock" } }
+          ]
+        },
+        "data_flow": {
+          "uz": [
+            "Foydalanuvchi tarif tanlab, savatga qoʻshadi. Frontend `configs.plan_details` ichida narx ham yuboradi, lekin server uni eʼtiborsiz qoldiradi.",
+            "`price_config()` narxni `Plan`, operatsion tizim litsenziyasi va qoʻshimchalardan serverda hisoblaydi; konfiguratsiya (domen, OS, VDS chegaralari) tekshiriladi.",
+            "`POST /orders/checkout/` savatni bitta tranzaksiyada buyurtmaga aylantiradi: narx joriy katalogdan qayta hisoblanadi, kupon qatori qulflanib ishlatilish soni oshiriladi, hisob-faktura yaratiladi va savat tozalanadi.",
+            "Foydalanuvchi hisob-fakturani toʻlaydi: `POST /billing/invoices/{id}/pay/`.",
+            "Balansdan toʻlashda hisob-faktura va foydalanuvchi qatorlari `select_for_update` bilan qulflanadi; holat (`unpaid`) va balans qulf ostida tekshiriladi. Mablagʻ yetmasa 402 qaytadi va hech narsa saqlanmaydi.",
+            "Yetsa, bitta tranzaksiyada: balans kamayadi, `Transaction` (chiqim, `balance_after`) yoziladi, hisob-faktura va buyurtma `paid` boʻladi, xizmatlar `active` boʻlib `renewal_date` hisoblanadi.",
+            "Click/Payme (hozir demo rejimda: imzolangan, 30 daqiqalik, foydalanuvchiga bogʻlangan sessiya) yoki bank orqali toʻlanganda shu hisob-faktura `mark_invoice_paid_externally` bilan yopiladi: daftarga yoziladi, balansga tegmaydi (`balance_after` boʻsh)."
+          ],
+          "en": [
+            "The user picks a tariff and adds it to the cart. The frontend also sends a price in `configs.plan_details`, but the server ignores it.",
+            "`price_config()` computes the price on the server from the `Plan`, the operating-system licence and the add-ons; the configuration (domain, OS, VDS limits) is validated.",
+            "`POST /orders/checkout/` turns the cart into an order in one transaction: the price is recomputed from the current catalogue, the coupon row is locked and its usage count raised, an invoice is created and the cart is cleared.",
+            "The user pays the invoice: `POST /billing/invoices/{id}/pay/`.",
+            "Paying from the balance locks the invoice and user rows with `select_for_update`; the status (`unpaid`) and the balance are checked under the lock. If funds are short, 402 is returned and nothing is saved.",
+            "Otherwise, in one transaction: the balance is reduced, a `Transaction` (outgoing, `balance_after`) is written, the invoice and order become `paid`, and services become `active` with a `renewal_date`.",
+            "A payment through Click/Payme (currently demo mode: a signed, 30-minute session bound to the user) or by bank transfer closes the same invoice via `mark_invoice_paid_externally`: it is written to the ledger and does not touch the balance (`balance_after` stays empty)."
+          ]
+        },
+        "challenge": {
+          "uz": "Bitta hisob-fakturani bir necha yoʻl bilan toʻlash mumkin: balansdan, Click/Payme orqali yoki bank oʻtkazmasi bilan, va foydalanuvchi checkoutʼda bir usulni tanlab, keyin boshqasi bilan toʻlashi mumkin. Pulga oid holat bir necha joyda turadi (balans, hisob-faktura, xizmat holati, daftar). Ikki soʻrov bir vaqtda kelsa yoki yarim yoʻlda xato chiqsa, ular bir-biridan ajralib ketishi mumkin: ikki marta yechilgan balans, toʻlanmay faollashgan xizmat, daftarda yoʻq pul.",
+          "en": "One invoice can be paid in several ways: from the balance, through Click/Payme or by bank transfer, and a user can pick one method at checkout and pay with another. The money-related state lives in several places (balance, invoice, service status, ledger). If two requests arrive at once, or something fails halfway, they can drift apart: a balance deducted twice, a service activated without payment, money missing from the ledger."
+        },
+        "solution": {
+          "uz": "Barcha pul amallari bitta modulda (`billing/services.py`), har biri `transaction.atomic` ichida. Balansdan toʻlashda hisob-faktura va foydalanuvchi qatorlari qulflanadi, holat va balans qulf ostida tekshiriladi; ikkinchi toʻlov 409 oladi, mablagʻ yetmasa 402 qaytadi va hech narsa saqlanmaydi. Har bir harakat `Transaction` daftariga yoziladi: `balance_after` faqat balansga tekkan yozuvlarda toʻldiriladi (kartadan toʻlovda boʻsh), shuning uchun «kirim − chiqim = balans» qoidasini har bir oqimdan keyin tekshirish mumkin va regressiya testlari shuni qiladi. Qolgani bazaga yuklangan: summa > 0 cheklovi va tashqi toʻlov identifikatori `(provider, external_id)` boʻyicha noyoblik. Narx esa har safar serverda qayta hisoblanadi, mijoz yuborgan narxga ishonilmaydi.",
+          "en": "All money operations live in one module (`billing/services.py`), each inside `transaction.atomic`. Paying from the balance locks the invoice and user rows and checks the status and balance under the lock; a second payment gets 409, and if funds are short 402 is returned and nothing is saved. Every movement is written to the `Transaction` ledger: `balance_after` is filled only for entries that touched the balance (empty for card payments), so the rule «incoming − outgoing = balance» can be checked after every flow, and the regression tests do exactly that. The rest is pushed into the database: an amount > 0 check and uniqueness on the external payment id `(provider, external_id)`. The price is recomputed on the server every time; the price sent by the client is never trusted."
+        }
+      }
+    },
+    {
+      "slug": "ultimate-xi-draft",
+      "title": { "uz": "Ultimate XI Draft", "en": "Ultimate XI Draft" },
+      "summary": {
+        "uz": "Futbol muxlislari uchun mobil-birinchi veb-oʻyin: tasodifiy jamoa va davrdan oʻyinchi tanlab XI tuzish, byudjet rejimi. Onlayn 1v1 xonalari Firebase Realtime Database orqali real vaqtda ishlaydi (kirish Firebase Auth bilan).",
+        "en": "A mobile-first football web game: build a starting XI from random teams and eras, plus a budget mode. Online 1v1 rooms run in real time on Firebase Realtime Database (sign-in via Firebase Auth)."
+      },
+      "description": {
+        "uz": "## Bu nima\nFutbol muxlislari uchun mobil-birinchi veb-oʻyin: oʻz XI jamoangizni yigʻasiz va u turnirda qanday oʻynashini koʻrasiz. Custom backend yoʻq: oʻyin mantiqi brauzerda ishlaydi, onlayn qismi Firebaseʼda.\n\n## Oʻyin rejimlari\n- **Draft:** slot mashina tasodifiy jamoa va davrni tanlaydi, shu tarkibdan bitta oʻyinchini olasiz, XI toʻlguncha.\n- **Byudjet:** boshlangʻich byudjet bilan bozordan oʻyinchi sotib olasiz.\n- **Onlayn 1v1:** ikki oʻyinchi xonada jamoa tuzadi, keyin oʻyin simulyatsiyasi boshlanadi.\n- Natija: Jahon chempionati 2026 va Chempionlar ligasi turnirlarining ehtimoliy (Monte-Karlo) simulyatsiyasi.\n\n## Firebase\nOnlayn xonalar **Firebase Realtime Database** orqali real vaqtda ishlaydi: xona holati, auksion va penalti hodisalari, shuningdek WebRTC signal almashinuvi shu orqali oʻtadi. Kirish Firebase Auth bilan. Maʼlumotlar bazasi qoidalari (`database.rules.json`) alohida testlar bilan tekshirilgan (`tests/rules`).\n\n## Texnik tomoni\n- React + TypeScript (strict), Vite, zustand, CSS Modules.\n- Oʻyin mantiqi (`engine/`) sof TypeScript: draft, byudjet, Elo, oʻyin va turnir simulyatsiyasi. Ogʻir hisob (Monte-Karlo) Web Workerʼlarda bajariladi, interfeys qotmaydi.\n- Oʻyin mantiqi Vitest testlari bilan qoplangan.",
+        "en": "## What it is\nA mobile-first football web game: you build your own starting XI and see how it would do in a tournament. There is no custom backend: the game logic runs in the browser and the online part runs on Firebase.\n\n## Game modes\n- **Draft:** a slot machine picks a random team and era, you take one player from that squad, until the XI is full.\n- **Budget:** you buy players from a market with a starting budget.\n- **Online 1v1:** two players build teams in a room, then a match simulation starts.\n- Results: a probabilistic (Monte Carlo) simulation of the FIFA World Cup 2026 and the Champions League.\n\n## Firebase\nOnline rooms run in real time on **Firebase Realtime Database**: the room state, auction and penalty events, and the WebRTC signalling all go through it. Sign-in uses Firebase Auth. The database rules (`database.rules.json`) are covered by separate tests (`tests/rules`).\n\n## Technical side\n- React + TypeScript (strict), Vite, zustand, CSS Modules.\n- The game logic (`engine/`) is pure TypeScript: draft, budget, Elo, match and tournament simulation. The heavy computation (Monte Carlo) runs in Web Workers, so the interface does not freeze.\n- The game logic is covered by Vitest tests."
+      },
+      "role": { "uz": "Asosiy dasturchi", "en": "Lead developer" },
+      "year": 2026,
+      "status": null,
+      "is_main": false,
+      "order": 7,
+      "skills": ["react", "typescript", "firebase"],
+      "links": { "live": "https://ultimate-team-nine.vercel.app/", "source": null, "docs": null },
+      "case_study": null
+    },
+    {
+      "slug": "1c-excel-import",
+      "title": { "uz": "1C Excel Import", "en": "1C Excel Import" },
+      "summary": {
+        "uz": "Excel hujjatlarini COM orqali 1Cʼga import qiluvchi Windows desktop ilova (Python, tkinter).",
+        "en": "A Windows desktop app that imports Excel documents into 1C via COM (Python, tkinter)."
+      },
+      "description": {
+        "uz": "## Bu nima\nExcel fayldagi hujjatlarni (hisob-faktura, bank vipiskasi, kassa) 1C bazasiga qoʻlda kiritmasdan yuklaydigan Windows desktop ilova. Python va tkinterʼda yozilgan, PyInstaller bilan `.exe` qilib beriladi.\n\n## Nima qiladi\n- Excel faylni oʻqiydi: e-faktura (didox) hisob-fakturalari, bank vipiskasi yoki kassa kirim-chiqimi.\n- Korxonani roʻyxatdan tanlaysiz (yangi 1C bazasini qoʻshish ham mumkin), fayl turini va faylni belgilaysiz.\n- «Tahlil qilish» hujjatlarni jadvalda koʻrsatadi: raqam, sana, sotuvchi, xaridor, pozitsiyalar soni, NDS bilan jami summa.\n- «1Cʼga yuklash» hujjatlarni 1Cʼda yaratadi, xohlasangiz ularni darhol oʻtkazadi (Провести).\n\n## Qanday ishlaydi\n1. 1C bazasiga COM orqali ulanadi (`V83.COMConnector`, `pywin32`).\n2. Excelʼni `openpyxl` bilan oʻqiydi: ustunlarni sarlavhasidan topadi, qatorlarni hujjatlarga yigʻadi, bank vipiskasida toʻlov maqsadidan hujjat turi va shartnoma raqamini ajratadi.\n3. Har hujjat uchun 1C kataloglaridan kontragent, ombor va boshqa rekvizitlarni topib, hujjatni toʻldiradi.\n4. Natija va ogohlantirishlar pastdagi log oynasiga chiqadi.\n\n## Ehtiyotkor qoidalar\nIlova taxmin qilmaydi. Har hujjatning natijasi jadvaldagi «Holat» ustunida koʻrinadi: yaratildi, oʻtkazib yuborildi (sariq) yoki xato (qizil), sababi bilan. Faylda xizmat nomi boʻlmasa, shu kontragentning oxirgi xizmat hujjatidagi nomenklatura olinadi va «tekshirib chiqing» degan ogohlantirish chiqadi. Metadata tuzilishi boshqacha boʻlgan korxonalar uchun alohida import moduli bor.\n\n## Nega onlayn demo yoʻq\nIlova Windowsʼda, 1C platformasi oʻrnatilgan kompyuterda ishlaydi, shuning uchun brauzerda ochib boʻlmaydi. Rasmdagi ekran sinov bazasi bilan olingan, mijoz maʼlumotlari xira qilingan.",
+        "en": "## What it is\nA Windows desktop app that loads documents from Excel files (invoices, bank statements, cash) into a 1C database without typing them in by hand. Written in Python and tkinter, shipped as an `.exe` built with PyInstaller.\n\n## What it does\n- Reads an Excel file: e-invoices (didox), a bank statement or cash receipts and payments.\n- You pick the company from a list (a new 1C database can be added), then the file type and the file.\n- \"Tahlil qilish\" (analyse) shows the documents in a table: number, date, seller, buyer, number of positions, total with VAT.\n- \"1C'ga yuklash\" (upload to 1C) creates the documents in 1C and, if you want, posts them right away (Провести).\n\n## How it works\n1. Connects to the 1C database over COM (`V83.COMConnector`, `pywin32`).\n2. Reads the Excel file with `openpyxl`: finds the columns by their headers, groups rows into documents, and for bank statements extracts the document type and the contract number from the payment purpose.\n3. For each document it looks up the counterparty, warehouse and other attributes in the 1C catalogs and fills the document in.\n4. Results and warnings appear in the log pane at the bottom.\n\n## Careful rules\nThe app does not guess. The result of each document is shown in the \"Holat\" (status) column: created, skipped (yellow) or error (red), with the reason. If a service name is missing in the file, the nomenclature from the counterparty's last service document is used and a \"please check\" warning is shown. Companies whose 1C metadata is structured differently have a separate import module.\n\n## Why there is no online demo\nThe app runs on Windows, on a computer with the 1C platform installed, so it cannot be opened in a browser. The screen shown is from a test database, with client data blurred."
+      },
+      "role": { "uz": "Asosiy dasturchi", "en": "Lead developer" },
+      "year": 2026,
+      "status": null,
+      "is_main": false,
+      "order": 8,
+      "skills": ["python"],
+      "links": { "live": null, "source": null, "docs": null },
+      "case_study": null
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# `npm run build` / `npm run snapshot` yozadigan fayllar (manba: API yoki snapshot/ dagi nusxa).
+# `frontend/snapshot/` esa COMMIT qilinadi: API o'chiq paytdagi oxirgi yaxshi nusxa.
+src/data/generated/
+public/snapshot-media/

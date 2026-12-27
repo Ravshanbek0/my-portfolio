@@ -1,0 +1,317 @@
+@import 'tailwindcss';
+
+/*
+  O'zbek lotin yozuvi: oʻ, gʻ (U+02BB) va tutuq belgisi ʼ (U+02BC).
+  Geist Sans'da U+02BB yo'q (tizim shriftiga tushib ketadi), Geist Mono'da U+02BC
+  monospace kengligida (0.6em) chizilgan, shuning uchun «Koʻp» «Ko ʻ p» bo'lib ko'rinadi.
+  Faqat shu ikki belgi Noto Sans'dan olinadi.
+  MUHIM: bu yuzlarning descriptor'lari (font-weight 100 900, normal) Geist bilan AYNAN bir xil
+  bo'lishi shart. Aks holda brauzer ularni alohida guruh deb hisoblaydi va faqat bittasini tanlaydi,
+  natijada qoida ishlamaydi. Bir xil guruhda keyin e'lon qilingan yuz ustun turadi, shuning uchun
+  bu qoidalar fontsource CSS'idan keyin turishi kerak (main.tsx tartibi).
+*/
+@font-face {
+  font-family: 'Geist Variable';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../node_modules/@fontsource-variable/noto-sans/files/noto-sans-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+02BB-02BC;
+}
+@font-face {
+  font-family: 'Geist Mono Variable';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../node_modules/@fontsource-variable/noto-sans/files/noto-sans-latin-wght-normal.woff2') format('woff2-variations');
+  unicode-range: U+02BB-02BC;
+}
+
+/*
+  Dizayn tizimi: "Midnight".
+  Yumshoq burchakli kartalar, ingichka chegaralar, bitta lime aksent, Geist shrifti.
+  Qorong'i mavzu asosiy; yorug' mavzu ham to'liq ishlaydi (brauzer sozlamasiga ergashadi).
+  Ranglar kontrasti: matn >= 4.5:1, forma chegarasi >= 3:1 (5-bosqichda qayta o'lchanadi).
+*/
+
+/* Light */
+:root {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --surface-2: #f3f3f0;
+  --ink: #0c0c0d;
+  --muted: #585860;
+  --line: #e4e4e0;
+  --line-strong: #c9c9c3;
+  --field: #8a8a90; /* forma maydoni chegarasi: UI komponent uchun >= 3:1 */
+  --accent: #3f6212;
+  --accent-ink: #ffffff;
+  --accent-soft: #edf4dc;
+  --glow: rgb(132 204 22 / 0.2);
+  --warn: #9a5b00;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #09090b;
+    --surface: #111113;
+    --surface-2: #18181b;
+    --ink: #f4f4f5;
+    --muted: #a1a1aa;
+    --line: #26262b;
+    --line-strong: #3f3f46;
+    --field: #71717a;
+    --accent: #bef264;
+    --accent-ink: #0a0a0a;
+    --accent-soft: #1b2610;
+    --glow: rgb(190 242 100 / 0.11);
+    --warn: #fbbf24;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #09090b;
+  --surface: #111113;
+  --surface-2: #18181b;
+  --ink: #f4f4f5;
+  --muted: #a1a1aa;
+  --line: #26262b;
+  --line-strong: #3f3f46;
+  --field: #71717a;
+  --accent: #bef264;
+  --accent-ink: #0a0a0a;
+  --accent-soft: #1b2610;
+  --glow: rgb(190 242 100 / 0.11);
+  --warn: #fbbf24;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-field: var(--field);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-warn: var(--warn);
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+html {
+  /* Yopishqoq (suzuvchi) header balandligi: mobilda ikki qator, keng ekranda bitta. */
+  scroll-padding-top: 7rem;
+  -webkit-text-size-adjust: 100%;
+}
+@media (min-width: 768px) {
+  html {
+    scroll-padding-top: 5.5rem;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* ---------- Qayta ishlatiladigan shakllar ----------
+   `components` qatlamida: Tailwind utility'lari (rounded-*, text-*) ularni ustidan bosib o'ta oladi. */
+@layer components {
+
+/* Karta: yumshoq burchak, ingichka chegara. */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+.card-hover:hover {
+  border-color: var(--line-strong);
+}
+
+/* Teg: stek, rol va h.k. */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 9999px;
+  background: var(--surface-2);
+  padding: 0.125rem 0.625rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* Tugmalar */
+.btn {
+  display: inline-flex;
+  height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0 1.375rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+.btn-primary {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+.btn-primary:disabled {
+  opacity: 0.6;
+}
+.btn-ghost {
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+}
+.btn-ghost:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Hero foni: yumshoq nur va nuqtali to'r (faqat tepada, pastga so'nadi). */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -14rem;
+  width: min(80rem, 140vw);
+  height: 34rem;
+  transform: translateX(-50%);
+  background: radial-gradient(closest-side, var(--glow), transparent);
+}
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(var(--line-strong) 1px, transparent 1.2px);
+  background-size: 26px 26px;
+  opacity: 0.5;
+  -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 0%, #000 0%, transparent 72%);
+  mask-image: radial-gradient(ellipse 75% 70% at 50% 0%, #000 0%, transparent 72%);
+}
+
+/* Screenshot yo'q payti: bezak naqsh (production'da matnsiz). */
+.shot-empty {
+  background-image:
+    radial-gradient(var(--line-strong) 1px, transparent 1.2px),
+    linear-gradient(135deg, transparent 0%, var(--accent-soft) 100%);
+  background-size:
+    18px 18px,
+    100% 100%;
+}
+}
+
+/* Kontent kirishi: yakuniy holat doim ko'rinadi, faqat siljish animatsiyasi. */
+@keyframes rise {
+  from {
+    transform: translateY(10px);
+  }
+  to {
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.55s ease-out both;
+}
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--accent) 55%, transparent);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 7px transparent;
+  }
+}
+.pulse-dot {
+  animation: pulse-ring 2.2s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Chop etish (CV sahifasi PDFga shu orqali saqlanadi): oq qog'oz, A4. */
+@page {
+  size: A4;
+  margin: 14mm;
+}
+@media print {
+  html,
+  body {
+    background: #fff !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
