@@ -83,28 +83,18 @@ Remove-Item Env:DATABASE_URL
 
 ### 3. Kodni GitHub'ga yuklash
 
-Papka hali git repo emas. Birinchi marta (PowerShell):
+**Bajarildi (2026-12-27):** kod `https://github.com/Ravshanbek0/my-portfolio` (`main`) ga yuklangan. Repo **ochiq (public)**, shuning uchun uchta ichki ish yozuvi (`docs/projects-inventory.md`, `docs/case-study-questions.md`, `docs/case-studies-draft.md`: lokal `D:\` yo'llar va private repolar tafsilotlari) ataylab **yuklanmagan**, ular lokalda `untracked` turadi. Keyingi o'zgarishlarda `git add .` ularni qo'shib yuboradi: avval `git status` ni ko'ring.
+
+Keyingi o'zgarishlarni yuborish (PowerShell):
 
 ```powershell
-cd D:\Frontend\Amaliyot\portfolio-sayt
-git init -b main
-git add .
+git add -A
 git status
+git commit -m "Nima o'zgardi"
+git push
 ```
 
-`git status` ro'yxatida **`.env`, `db.sqlite3`, `.venv/`, `node_modules/`** bo'lmasligi kerak (`.gitignore` ularni chiqarib tashlaydi). Bo'lsa to'xtang va tekshiring. Hammasi toza bo'lsa:
-
-```powershell
-git commit -m "Portfolio: backend, frontend, deploy"
-```
-
-```powershell
-git remote add origin https://github.com/<sizning-login>/<repo-nomi>.git
-```
-
-```powershell
-git push -u origin main
-```
+`git status` ro'yxatida **`.env`, `db.sqlite3`, `.venv/`, `node_modules/`** va yuqoridagi uchta ichki hujjat bo'lmasligi kerak.
 
 ### 4. Render: Blueprint orqali ikkala servisni yaratish
 
